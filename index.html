@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ศูนย์พัฒนาอาชีพผู้พิการ - AI Assistant</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Your own stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+
+<!-- Header -->
+<header class="bg-white shadow-lg">
+  <div class="container mx-auto px-6 py-4">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full flex items-center justify-center">
+          <span class="text-white text-xl font-bold">🤝</span>
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold text-gray-800">ศูนย์พัฒนาอาชีพผู้พิการ</h1>
+          <p class="text-sm text-gray-600">เทคโนโลยี AI เพื่อโอกาสใหม่</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex space-x-6">
+        <a href="#jobs" class="text-gray-700 hover:text-blue-600 transition-colors">หางาน</a>
+        <a href="#skills" class="text-gray-700 hover:text-blue-600 transition-colors">พัฒนาทักษะ</a>
+        <a href="#ai-chat" class="text-gray-700 hover:text-blue-600 transition-colors">AI ช่วยเหลือ</a>
+        <a href="#support" class="text-gray-700 hover:text-blue-600 transition-colors">สนับสนุน</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Main Content -->
+<main class="container mx-auto px-6 py-8">
+  <!-- Hero Section -->
+  <section class="text-center mb-12 fade-in">
+    <h2 class="text-4xl font-bold text-gray-800 mb-4">สร้างอนาคตใหม่ด้วยเทคโนโลยี</h2>
+    <p class="text-xl text-gray-600 mb-8">ระบบ AI ช่วยเหลือการสื่อสาร พัฒนาทักษะ และหาโอกาสทำงานสำหรับผู้พิการ</p>
+    <button onclick="scrollToChat()"
+            class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover:from-blue-600 hover:to-indigo-700 transition-all transform hover:scale-105 shadow-lg">
+      เริ่มใช้ AI Assistant
+    </button>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="grid md:grid-cols-3 gap-8 mb-12">
+    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow fade-in">
+      <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+        <span class="text-2xl">💼</span>
+      </div>
+      <h3 class="text-2xl font-bold text-gray-800 mb-3">หาโอกาสทำงาน</h3>
+      <p class="text-gray-600">ค้นหางานที่เหมาะสมกับความสามารถและความสนใจของคุณ</p>
+    </div>
+
+    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow fade-in">
+      <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+        <span class="text-2xl">🎓</span>
+      </div>
+      <h3 class="text-xl font-bold text-gray-800 mb-3">พัฒนาทักษะ</h3>
+      <p class="text-gray-600">เรียนรู้ทักษะใหม่ผ่านหลักสูตรออนไลน์ที่ออกแบบเฉพาะ</p>
+    </div>
+
+    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow fade-in">
+      <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+        <span class="text-2xl">🤖</span>
+      </div>
+      <h3 class="text-xl font-bold text-gray-800 mb-3">AI ช่วยสื่อสาร</h3>
+      <p class="text-gray-600">ระบบ AI ช่วยแปลภาษามือ แปลงเสียงเป็นข้อความ และอื่นๆ</p>
+    </div>
+  </section>
+
+  <!-- Job Opportunities -->
+  <section id="jobs" class="mb-12">
+    <h3 class="text-3xl font-bold text-gray-800 mb-8 text-center">โอกาสทำงานแนะนำ</h3>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-blue-500">
+        <div class="flex justify-between items-start mb-4">
+          <h4 class="text-xl font-bold text-gray-800">นักพัฒนาเว็บไซต์</h4>
+          <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">รีโมท</span>
+        </div>
+        <p class="text-gray-600 mb-4">พัฒนาเว็บไซต์และแอปพลิเคชัน เหมาะสำหรับผู้ที่มีความสามารถด้านการเขียนโปรแกรม</p>
+        <div class="flex justify-between items-center">
+          <span class="text-blue-600 font-semibold">฿25,000 - ฿45,000</span>
+          <a href="devsection.html"> 
+          <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">สมัครงาน</button></a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-purple-500">
+        <div class="flex justify-between items-start mb-4">
+          <h4 class="text-xl font-bold text-gray-800">นักออกแบบกราฟิก</h4>
+          <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-semibold">พาร์ทไทม์</span>
+        </div>
+        <p class="text-gray-600 mb-4">ออกแบบสื่อโฆษณา โลโก้ และงานกราฟิกต่างๆ สามารถทำงานจากที่บ้านได้</p>
+        <div class="flex justify-between items-center">
+          <span class="text-blue-600 font-semibold">฿15,000 - ฿30,000</span>
+          <a href="gfdesignsection.html">
+          <button class="bg-purple-500 text-white px-4 py-2 rounded-lg hover:bg-purple-600 transition-colors">สมัครงาน</button></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Chat Assistant -->
+  <section id="ai-chat" class="bg-white rounded-xl shadow-lg p-6 mb-12">
+    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">🤖 AI Assistant - ผู้ช่วยอัจฉริยะ</h3>
+
+    <!-- Chat Interface -->
+    <div class="border rounded-lg h-96 flex flex-col">
+      <!-- Chat Messages -->
+      <div id="chatMessages" class="flex-1 p-4 overflow-y-auto bg-gray-50">
+        <div class="flex items-start space-x-3 mb-4">
+          <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center">
+            <span class="text-white text-sm">🤖</span>
+          </div>
+          <div class="chat-bubble bg-blue-100 p-3 rounded-lg">
+            <p class="text-gray-800">สวัสดีครับ! ผมคือ AI Assistant ผมสามารถช่วยคุณในเรื่องต่างๆ ได้ เช่น:</p>
+            <ul class="mt-2 text-sm text-gray-700">
+              <li>• แปลภาษามือเป็นข้อความ</li>
+              <li>• แปลงเสียงเป็นข้อความ</li>
+              <li>• หาโอกาสทำงานที่เหมาะสม</li>
+              <li>• แนะนำหลักสูตรเรียน</li>
+              <li>• ให้คำปรึกษาด้านอาชีพ</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div id="typingIndicator" class="typing-indicator items-start space-x-3 mb-4">
+          <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center">
+            <span class="text-white text-sm">🤖</span>
+          </div>
+          <div class="bg-gray-200 p-3 rounded-lg flex space-x-1">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Input -->
+      <div class="border-t p-4">
+        <div class="flex space-x-3">
+          <input type="text" id="chatInput"
+                 placeholder="พิมพ์ข้อความหรือคำถามของคุณ..."
+                 class="flex-1 border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                 onkeypress="handleKeyPress(event)">
+          <button onclick="sendMessage()"
+                  class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+            ส่ง
+          </button>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="flex flex-wrap gap-2 mt-3">
+          <button onclick="quickMessage('หาโอกาสทำงานให้หน่อย')"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm hover:bg-gray-200 transition-colors">
+            หาโอกาสทำงาน
+          </button>
+          <button onclick="quickMessage('แนะนำหลักสูตรเรียน')"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm hover:bg-gray-200 transition-colors">
+            หลักสูตรเรียน
+          </button>
+          <button onclick="quickMessage('ช่วยแปลภาษามือ')"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm hover:bg-gray-200 transition-colors">
+            แปลภาษามือ
+          </button>
+          <button onclick="quickMessage('ให้คำปรึกษาอาชีพ')"
+                  class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm hover:bg-gray-200 transition-colors">
+            คำปรึกษาอาชีพ
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Development -->
+  <section id="skills" class="mb-12">
+    <h3 class="text-3xl font-bold text-gray-800 mb-8 text-center">หลักสูตรพัฒนาทักษะ</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-xl p-6 shadow-lg">
+        <div class="w-full h-32 bg-gradient-to-r from-blue-400 to-blue-600 rounded-lg mb-4 flex items-center justify-center">
+          <span class="text-white text-4xl">💻</span>
+        </div>
+        <h4 class="text-xl font-bold text-gray-800 mb-2">การเขียนโปรแกรม Python</h4>
+        <p class="text-gray-600 mb-4">เรียนรู้พื้นฐานการเขียนโปรแกรม Python สำหรับผู้เริ่มต้น</p>
+        <div class="flex justify-between items-center">
+          <span class="text-green-600 font-semibold">ฟรี</span>
+          <a href="https://www.youtube.com/playlist?list=PLltVQYLz1BMBe14u-5pxxEsbJSbdxd1Vs">
+          <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">เริ่มเรียน</button>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 shadow-lg">
+        <div class="w-full h-32 bg-gradient-to-r from-purple-400 to-purple-600 rounded-lg mb-4 flex items-center justify-center">
+          <span class="text-white text-4xl">🎨</span>
+        </div>
+        <h4 class="text-xl font-bold text-gray-800 mb-2">การออกแบบกราฟิก</h4>
+        <p class="text-gray-600 mb-4">เรียนรู้การใช้โปรแกรมออกแบบและหลักการออกแบบ</p>
+        <div class="flex justify-between items-center">
+          <span class="text-green-600 font-semibold">ฟรี</span>
+          <a href="https://www.youtube.com/playlist?list=PLKXG8hI2ZMJSGliXmeawDz0oy6cswpORT">
+          <button class="bg-purple-500 text-white px-4 py-2 rounded-lg hover:bg-purple-600 transition-colors">เริ่มเรียน</button>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 shadow-lg">
+        <div class="w-full h-32 bg-gradient-to-r from-green-400 to-green-600 rounded-lg mb-4 flex items-center justify-center">
+          <span class="text-white text-4xl">📱</span>
+        </div>
+        <h4 class="text-xl font-bold text-gray-800 mb-2">Digital Marketing</h4>
+        <p class="text-gray-600 mb-4">เรียนรู้การตลาดออนไลน์และการสร้างรายได้จากโซเชียล</p>
+        <div class="flex justify-between items-center">
+          <span class="text-green-600 font-semibold">ฟรี</span>
+          <a href="https://www.youtube.com/playlist?list=PLXa5k-zW5T_2LK5evYjU2Ytyz51SSp9AZ"> 
+          <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors">เริ่มเรียน</button>
+          </a>  
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white py-8">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="text-xl font-bold mb-4">ศูนย์พัฒนาอาชีพผู้พิการ</h4>
+        <p class="text-gray-300">เทคโนโลยี AI เพื่อสร้างโอกาสและพัฒนาคุณภาพชีวิตผู้พิการ</p>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold mb-4">บริการ</h4>
+        <ul class="space-y-2 text-gray-300">
+          <li>หาโอกาสทำงาน</li>
+          <li>พัฒนาทักษะ</li>
+          <li>AI ช่วยสื่อสาร</li>
+          <li>คำปรึกษาอาชีพ</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold mb-4">ติดต่อเรา</h4>
+        <p class="text-gray-300">📧 piyawat.i@kkumail.com</p>
+        <p class="text-gray-300">📞 098-6372996</p>
+      </div>
+    </div>
+    <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+      <p>&copy; 2024 ศูนย์พัฒนาอาชีพผู้พิการ. สงวนลิขสิทธิ์.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Page‑level scripts -->
+<script>
+  function scrollToChat() {
+    document.getElementById('ai-chat').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function handleKeyPress(event) {
+    if (event.key === 'Enter') sendMessage();
+  }
+
+  function quickMessage(message) {
+    document.getElementById('chatInput').value = message;
+    sendMessage();
+  }
+
+  function sendMessage() {
+    const input = document.getElementById('chatInput');
+    const message = input.value.trim();
+    if (!message) return;
+
+    addMessage(message, 'user');
+    input.value = '';
+    showTypingIndicator();
+
+    setTimeout(() => {
+      hideTypingIndicator();
+      const response = generateAIResponse(message);
+      addMessage(response, 'ai');
+    }, 1000);
+  }
+
+  function addMessage(message, sender) {
+    const chatMessages = document.getElementById('chatMessages');
+    const messageDiv = document.createElement('div');
+    messageDiv.className = 'flex items-start space-x-3 mb-4';
+
+    const bubbleColor = sender === 'user' ? 'bg-green-100' : 'bg-blue-100';
+    const icon = sender === 'user' ? '👤' : '🤖';
+    const bgColor = sender === 'user' ? 'bg-green-500' : 'bg-blue-500';
+
+    messageDiv.innerHTML = `
+      <div class="w-8 h-8 ${bgColor} rounded-full flex items-center justify-center">
+        <span class="text-white text-sm">${icon}</span>
+      </div>
+      <div class="chat-bubble ${bubbleColor} p-3 rounded-lg max-w-sm">
+        <p class="text-gray-800">${message}</p>
+      </div>
+    `;
+
+    chatMessages.appendChild(messageDiv);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  }
+
+  function showTypingIndicator() {
+    document.getElementById('typingIndicator').classList.add('flex');
+    document.getElementById('typingIndicator').classList.remove('hidden');
+    document.getElementById('chatMessages').scrollTop = document.getElementById('chatMessages').scrollHeight;
+  }
+
+  function hideTypingIndicator() {
+    document.getElementById('typingIndicator').classList.add('hidden');
+    document.getElementById('typingIndicator').classList.remove('flex');
+  }
+
+  function generateAIResponse(message) {
+    const msg = message.toLowerCase();
+
+    if (msg.includes('งาน') || msg.includes('โอกาส')) {
+      return `📌 นักพัฒนาเว็บไซต์ (รีโมท) - ฿25,000-45,000<br>
+📌 นักออกแบบกราฟิก (พาร์ทไทม์) - ฿15,000-30,000<br>
+📌 นักเขียนเนื้อหา (ฟรีแลนซ์) - ฿300-500/ชิ้น`;
+    }
+
+    if (msg.includes('หลักสูตร') || msg.includes('เรียน')) {
+      return `🎓 การเขียนโปรแกรม Python (ฟรี)<br>
+🎓 การออกแบบกราฟิก (ฟรี)<br>
+🎓 Digital Marketing (ฟรี)<br>
+🎓 การพัฒนาเว็บไซต์ (ฟรี)`;
+    }
+
+    if (msg.includes('ภาษามือ')) {
+      return `🤟 แปลภาษามือเป็นข้อความแบบเรียลไทม์<br>
+🤟 แปลข้อความเป็นภาษามือ<br>
+🤟 บันทึกและเรียนรู้ภาษามือใหม่`;
+    }
+
+    if (msg.includes('ปรึกษา') || msg.includes('อาชีพ')) {
+      return `💡 ด้านการเลือกอาชีพ<br>
+💡 พัฒนาทักษะ<br>
+💡 เตรียมตัวสมัครงาน<br>
+💡 สร้างรายได้เสริม`;
+    }
+    return `ขอบคุณสำหรับคำถามครับ ผมสามารถช่วยคุณได้ในหลายเรื่อง เช่น:<br>
+- หาโอกาสทำงาน<br>
+- แนะนำหลักสูตรเรียน<br>
+- แปลภาษามือ<br>
+- ให้คำปรึกษาด้านอาชีพ`;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สมัครงานนักพัฒนาเว็บไซต์ (สำหรับผู้พิการ)</title>
+    <style>
+        /* ... (CSS เดิม) ... */
+        body { font-family: "Prompt", sans-serif; background-color: #f0fdfa; margin: 0; padding: 0; }
+        .container { max-width: 750px; margin: 50px auto; background-color: white; padding: 35px; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+        h2 { text-align: center; color: #0f766e; margin-bottom: 25px; font-size: 26px; }
+        label { display: block; margin-top: 15px; font-weight: 600; color: #374151; }
+        input, textarea { width: 100%; padding: 10px; margin-top: 6px; border-radius: 10px; border: 1px solid #d1d5db; box-sizing: border-box; font-size: 15px; }
+        textarea { resize: vertical; min-height: 80px; }
+        .radio-group { display: flex; gap: 15px; margin-top: 8px; }
+        .radio-group label { font-weight: normal; display: flex; align-items: center; }
+        button { background-color: #0f766e; color: white; padding: 12px 20px; border: none; border-radius: 10px; margin-top: 25px; cursor: pointer; font-size: 16px; width: 100%; transition: background-color 0.2s ease; }
+        button:hover { background-color: #115e59; }
+        .message { text-align: center; margin-top: 20px; font-weight: 600; color: #10b981; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>สมัครงานนักพัฒนาเว็บไซต์ (สำหรับผู้พิการ)</h2>
+        <form id="devForm" method="POST" action="#">
+            
+            <label>ชื่อ-นามสกุล</label>
+            <input type="text" id="name" name="name" placeholder="กรอกชื่อเต็มของคุณ" required>
+
+            <label>อีเมล</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+            <label>เบอร์โทรศัพท์</label>
+            <input type="tel" id="phone" name="phone" placeholder="กรอกเบอร์โทร" required>
+
+            <label>ที่อยู่ปัจจุบัน</label>
+            <textarea id="address" name="address" placeholder="บ้านเลขที่ / ถนน / เขต / จังหวัด" required></textarea>
+
+            <label>อายุ</label>
+            <input type="number" id="age" name="age" required>
+
+            <label>เพศ</label>
+            <div class="radio-group">
+                <label><input type="radio" name="sex" value="ชาย" required> ชาย</label>
+                <label><input type="radio" name="sex" value="หญิง"> หญิง</label>
+                <label><input type="radio" name="sex" value="อื่น ๆ"> อื่น ๆ</label>
+            </div>
+
+            <label>ประเภทความพิการ</label>
+            <input type="text" id="disability" name="disability" placeholder="เช่น ความพิการทางร่างกาย / การได้ยิน / การมองเห็น" required>
+
+            <label>ภาษาหรือเทคโนโลยีที่ถนัด</label>
+            <textarea id="languages" name="languages" placeholder="เช่น HTML, CSS, JavaScript, React, Node.js" required></textarea>
+
+            <label>ประสบการณ์การพัฒนาเว็บไซต์</label>
+            <textarea id="experience" name="experience" placeholder="เช่น เคยทำเว็บไซต์ส่วนตัว / โปรเจกต์ในมหาวิทยาลัย / งานฟรีแลนซ์"></textarea>
+
+            <label>ลิงก์ผลงาน (Portfolio / GitHub)</label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/username หรือ https://portfolio.me">
+
+            <label>จุดแข็งหรือแรงบันดาลใจในการเป็นนักพัฒนา</label>
+            <textarea id="motivation" name="motivation" placeholder="เล่าเกี่ยวกับแรงบันดาลใจหรือสิ่งที่ชอบเกี่ยวกับการพัฒนาเว็บไซต์"></textarea>
+
+            <button type="submit" id="submitButton">ส่งใบสมัคร</button>
+            <div id="statusMessage" class="message" style="display:none;"></div>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('devForm');
+        const statusMessage = document.getElementById('statusMessage');
+        const submitButton = document.getElementById('submitButton');
+        
+        // ********** เปลี่ยนเป็น Web app URL ที่คุณได้มาจาก Apps Script **********
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxORIZxT0tUvc49ECFKwcATCxPXNvjp0Gu5V3BPqK-zp0HuGS8s6SeyCYRvM68hAlz8/exec';
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // ป้องกันการส่งแบบฟอร์มตามปกติ (ไม่ให้รีโหลดหน้า)
+            
+            statusMessage.style.display = 'block';
+            statusMessage.style.color = '#3b82f6'; // สีฟ้า
+            statusMessage.textContent = 'กำลังส่งข้อมูล... โปรดรอสักครู่';
+            submitButton.disabled = true; // ปิดปุ่มระหว่างส่ง
+            
+            const formData = new FormData(form);
+            
+            fetch(SCRIPT_URL, {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.result === 'success') {
+                    statusMessage.style.color = '#10b981'; // สีเขียว
+                    statusMessage.textContent = '✅ ส่งใบสมัครสำเร็จแล้ว! ขอบคุณที่สนใจค่ะ/ครับ';
+                    form.reset(); // ล้างข้อมูลในฟอร์ม
+                } else {
+                    statusMessage.style.color = '#ef4444'; // สีแดง
+                    statusMessage.textContent = '❌ เกิดข้อผิดพลาดในการส่งข้อมูล: ' + (data.message || 'กรุณาลองใหม่อีกครั้ง');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                statusMessage.style.color = '#ef4444'; // สีแดง
+                statusMessage.textContent = '❌ เกิดข้อผิดพลาด: ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ได้';
+            })
+            .finally(() => {
+                submitButton.disabled = false; // เปิดปุ่มเมื่อเสร็จสิ้น
+            });
+        });
+    </script>
+</body>
+</html>
